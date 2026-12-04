@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <title>Host · Quiz Night</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/admin.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="wordmark" href="/">QUIZ NIGHT</a><a class="host-link" href="/">Back to game</a></header>
+  <main class="wrap admin-wrap">
+    <p class="eyebrow">HOST DESK</p>
+    <section class="card" id="login-card">
+      <h1>Host sign in</h1>
+      <p class="muted">Enter the host password to run the game.</p>
+      <form id="login-form" class="answer-form">
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button type="submit">Sign in</button>
+      </form>
+      <p class="notice" id="login-message" role="status"></p>
+    </section>
+
+    <section id="host-panel" hidden>
+      <section class="card">
+        <p class="eyebrow">NEW ROUND</p>
+        <h1>Ask a question</h1>
+        <form id="question-form" class="answer-form">
+          <label for="question-input">Question</label>
+          <textarea id="question-input" maxlength="300" rows="3" placeholder="What would you like to ask?" required></textarea>
+          <button type="submit">Ask players</button>
+        </form>
+        <p class="notice" id="host-message" role="status"></p>
+      </section>
+      <section class="card answers-card">
+        <div class="round-heading">
+          <div><p class="eyebrow">CURRENT ROUND</p><h2 id="current-question">No question yet</h2></div>
+          <button class="button-secondary" id="close-round" type="button" hidden>Close question</button>
+        </div>
+        <p class="muted" id="round-status">Ask a question to start a round.</p>
+        <div class="answer-heading"><h2>Answers</h2><span class="count" id="answer-count">0</span></div>
+        <ol class="answer-list" id="answer-list"><li class="empty">Answers will appear here.</li></ol>
+      </section>
+      <button class="text-button" id="sign-out" type="button">Sign out</button>
+    </section>
+  </main>
+  <footer>Quiz Night <span>·</span> Host desk</footer>
+</body>
+</html>

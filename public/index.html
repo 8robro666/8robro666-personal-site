@@ -3,12 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#191970">
-  <meta name="description" content="The totally official homepage of 8robro666.">
-  <title>8robro666's totally awesome homepage!!!</title>=
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="A simple place to play along with the quiz.">
+  <title>Quiz Night</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/player.js" defer></script>
 </head>
 <body>
-  <div class="top-bar">deez nuts </div>
-  <div class="site">
+  <header class="topbar"><a class="wordmark" href="/">QUIZ NIGHT</a><a class="host-link" href="/admin.html">Host sign in</a></header>
+  <main class="wrap player-wrap">
+    <p class="eyebrow">YOU'RE PLAYING</p>
+    <section class="card" id="game-card" aria-live="polite">
+      <h1 id="question-title">Hang tight…</h1>
+      <p class="muted" id="question-note">Waiting for the host to start a question.</p>
+      <form id="answer-form" class="answer-form" hidden>
+        <label for="player-name">Your name</label>
+        <input id="player-name" name="name" maxlength="40" placeholder="Name" autocomplete="name" required>
+        <label for="player-answer">Your answer</label>
+        <textarea id="player-answer" name="answer" maxlength="500" rows="4" placeholder="Type your answer" required></textarea>
+        <button type="submit">Send answer</button>
+      </form>
+      <p class="notice" id="message" role="status"></p>
+    </section>
+    <p class="small-note">Keep this page open. New questions show up automatically.</p>
+  </main>
+  <footer>Quiz Night <span>·</span> Just for fun</footer>
 </body>
 </html>
